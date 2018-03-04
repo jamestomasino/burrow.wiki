@@ -1,1 +1,1 @@
-Welcome to the burrow wiki!
+Burrow is a very simple utility for managing gopher hole content. Visit the [Getting Started Guide](https://github.com/jamestomasino/burrow/wiki/Getting-Started).
