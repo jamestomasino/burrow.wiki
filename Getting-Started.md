@@ -38,6 +38,8 @@ Burrow is helpful in creating individual phlog posts, adding recipes, or making 
 
 Those fields are separated by actual tabs, not spaces. That's very important in gopher. This very basic gophermap will allow visitors to your gopher hole to find your phlog posts, recipes, and topic notes. As soon as you use burrow to create individual entries everything should wire itself together, and that `Last Updated` date will automatically change.
 
+- - - - -
+
 ### Appendix A. Ask for help
 
 I hang out on irc at irc.sdf.org in #gopher. Feel free to ask me any questions you might have.
