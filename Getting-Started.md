@@ -38,6 +38,16 @@ Burrow is helpful in creating individual phlog posts, adding recipes, or making 
 
 Those fields are separated by actual tabs, not spaces. That's very important in gopher. This very basic gophermap will allow visitors to your gopher hole to find your phlog posts, recipes, and topic notes. As soon as you use burrow to create individual entries everything should wire itself together, and that `Last Updated` date will automatically change.
 
-### 6. Ask for help
+### Appendix A. Ask for help
 
 I hang out on irc at irc.sdf.org in #gopher. Feel free to ask me any questions you might have.
+
+### Appendix B. Common problems
+
+Well, there's not many users of burrow just yet, so I'm not sure how common these are. Still, it's good to summarize them somewhere.
+
+#### Problem: I can't get my gopher hole to auto-update git on SDF cluster using burrow
+
+What an extremely specific issue! If you are trying to auto-update your gopher content using git, you have probably set up a `cron` job to do so. You may have decided to use `burrow update-git` as the command to run. Unfortunately, burrow requires **GNU getopt** to parse the command line parameters and SDF's cluster has a small issue. By default cron runs in a minimal shell with a PATH that has /usr/bin listed before /usr/pkg/bin. There's a non-GNU version of getopt in /usr/bin, and that breaks everything.
+
+My advice, set up a cron job to change to your gopher directory and run git pull -q. You don't need burrow for that.
